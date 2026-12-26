@@ -2,6 +2,8 @@
 
 A collection of Python + Selenium WebDriver scripts for automated UI testing of e-commerce-style web applications (e.g. login, registration, cart, checkout, product search, and general UI interactions such as frames, waits, and scrolling).
 
+New to WebDriver? Start with [short Python examples for waits, locators and frames](https://github.com/vighs08/selenium_practicals).
+
 ## Overview
 
 This repository is a personal/learning project containing standalone Selenium automation scripts rather than a single structured test suite. Each `.py` file automates and verifies one specific user flow or UI behavior on a demo e-commerce site.
